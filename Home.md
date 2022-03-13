@@ -11,3 +11,5 @@ https://github.com/glycerine/offheap
 https://github.com/cespare/kvcache/
 
 https://github.com/syndtr/goleveldb/tree/master/leveldb
+
+https://golangexample.com/a-high-performance-concurrent-sorted-map-based-on-skip-list/
