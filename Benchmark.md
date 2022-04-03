@@ -1,8 +1,10 @@
+
+```
 Kernel: 5.10.0-11-amd64
 Go: 1.18
 CPU: AMD Ryzen 7 4800H with Radeon Graphics (16) @
-Memory: 6457MiB / 30076MiB
-```
+Memory: 30076MiB
+
 $ go test -benchmem -run=^$ -bench ^BenchmarkDB  
 goos: linux
 goarch: amd64
